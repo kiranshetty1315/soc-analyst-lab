@@ -10,3 +10,9 @@ VM: Kali in VirtualBox, hostname GhostShell, user kali.
 - wtmp / last: successful logins
 - btmp: failed logins (lastb not installed)
 - journalctl shows sudo use, cron sessions, kernel messages
+
+## Failed sudo test (2026-12-30)
+Generated 1 incorrect sudo password attempt and found it in journalctl:
+- unix_chkpwd: password check failed for user (kali)
+- pam_unix(sudo:auth): authentication failure
+- sudo: 1 incorrect password attempt, COMMAND=/usr/bin/whoami
